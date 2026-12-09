@@ -94,12 +94,15 @@ test.
 ## 9. Result
 
 Read after the end date. Ad numbers come from TikTok Ads Manager. Sessions and signups come from
-GA4, covering November 18 to 24.
+GA4, covering November 18 to 24. Screenshots are in `../hw9-ad-result-and-cold-start/ad-result-screenshots/`.
 
+- **Days run:** 6 (November 18 to 23), not the 7 the template asks for.
 - **Impressions:** 12,575 **Clicks:** 136 **Click rate:** 1.08%
 - **Signups:** 0 **Signup rate:** 0% (0 of 136 clicks)
 - **Spend:** $100.00 **Cost per signup:** none; $100 bought zero signups
 - **Cost per click:** $0.74 **CPM:** $7.95
+- **Signups by source:** the ad link had no UTMs, so GA4 groups this traffic by referrer, not by
+  UTM campaign. `tiktok.com / referral` is the ad.
 - **GA4 sessions from TikTok:** 130 (`tiktok.com / referral`). 24 were engaged sessions (18.5%),
   and the average engagement time was about 2 seconds.
 - **Call: FAIL.**
@@ -115,7 +118,8 @@ TikTok reported 91 "conversions" at $1.10 each. Those are TikTok's engaged sessi
 and GA4 counted only 24 engaged sessions from TikTok. We are using GA4's number.
 
 **Did we do what section 7 said?** Partly. We stopped paid spend after November 23 and did not
-re-run it. Next we will fix the page before spending again:
+re-run it. Fixing the page is now ranked #1 in our HW9 backlog
+(`../hw9-ad-result-and-cold-start/backlog.md`). Next we will fix the page before spending again:
 
 1. Put the email signup at the top of the homepage, so a visitor who stays 2 seconds still sees
    it.
